@@ -1,0 +1,37 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+backend/.local_db.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Firebase / Credentials
+*serviceAccountKey*.json
+*firebase-adminsdk*.json
+.firebase/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Uploads / Temp
+backend/uploads/
+tmp/
